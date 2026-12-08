@@ -1,0 +1,5 @@
+# Runtime: standard library only -- nothing to install.
+#
+# Optional:
+#   anthropic>=0.40   # fluent prose instead of extractive answers
+#   pytest>=8.0       # to run the test suite

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "websurf-bot"
+version = "1.0.0"
+description = "A security-hardened, web-searching chatbot with online learning and stated opinions"
+requires-python = ">=3.11"
+dependencies = []                      # standard library only
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+websurf-bot = "websurf_bot.cli:main"
+
+[tool.setuptools]
+packages = ["websurf_bot"]
+
+[tool.setuptools.package-data]
+websurf_bot = ["data/*.jsonl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning"]
