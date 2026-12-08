@@ -1,0 +1,17 @@
+{
+  "_note": "Query rewrites produced by a language model (Claude) following the exact prompt in llm.py LLMComposer.rewrite_query: 2-8 words, resolve references, keep proper nouns, add a year only if the question is about something recent. Written on 2026-12-07 BEFORE any retrieval was run, so the rewrites could not be tuned to the results.",
+  "rewrites": {
+    "what happened in the markets today": "stock markets December 2026",
+    "latest news on semiconductor export rules": "semiconductor export controls December 2026",
+    "what is the latest on interest rate decisions": "central bank interest rate decision December 2026",
+    "recent news about electric vehicle sales": "electric vehicle sales 2026",
+    "what is happening with ai regulation right now": "AI regulation December 2026",
+    "latest developments in the middle east conflict": "Middle East conflict December 2026",
+    "what did tesla announce recently": "Tesla announcement December 2026",
+    "current news on inflation in the united kingdom": "UK inflation rate November 2026",
+    "who was alan turing": "Alan Turing biography",
+    "what is the capital of kazakhstan": "Kazakhstan capital city",
+    "how does tls certificate verification work": "TLS certificate verification chain of trust",
+    "what is an exchange traded fund": "exchange traded fund definition"
+  }
+}

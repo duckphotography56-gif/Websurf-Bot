@@ -1,0 +1,553 @@
+{
+  "generated": "2026-12-07T16:08:50+00:00",
+  "note": "Query rewrites produced by a language model (Claude) following the exact prompt in llm.py LLMComposer.rewrite_query: 2-8 words, resolve references, keep proper nouns, add a year only if the question is about something recent. Written on 2026-12-07 BEFORE any retrieval was run, so the rewrites could not be tuned to the results.",
+  "summary": {
+    "raw": {
+      "current": {
+        "n": 8,
+        "answered": 1.0,
+        "domains": 1.0,
+        "quality": 0.938,
+        "relevance": 0.612,
+        "fresh_7d": 0.75,
+        "dated": 0.75,
+        "latency_s": 18.55
+      },
+      "reference": {
+        "n": 4,
+        "answered": 1.0,
+        "domains": 1.25,
+        "quality": 0.713,
+        "relevance": 0.805,
+        "fresh_7d": 0.0,
+        "dated": 0.125,
+        "latency_s": 7.742
+      }
+    },
+    "rewritten": {
+      "current": {
+        "n": 8,
+        "answered": 1.0,
+        "domains": 1.0,
+        "quality": 0.969,
+        "relevance": 0.468,
+        "fresh_7d": 0.875,
+        "dated": 0.875,
+        "latency_s": 15.211
+      },
+      "reference": {
+        "n": 4,
+        "answered": 1.0,
+        "domains": 1.5,
+        "quality": 0.756,
+        "relevance": 0.765,
+        "fresh_7d": 0.125,
+        "dated": 0.208,
+        "latency_s": 16.392
+      }
+    }
+  },
+  "rows": [
+    {
+      "config": "raw",
+      "question": "what happened in the markets today",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.796,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 19.15,
+      "providers": "news-feeds",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "what happened in the markets today"
+    },
+    {
+      "config": "rewritten",
+      "question": "what happened in the markets today",
+      "kind": "current",
+      "answered": true,
+      "sources": 2,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.409,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 16.51,
+      "providers": "news-feeds",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "stock markets December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "latest news on semiconductor export rules",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.39,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 14.75,
+      "providers": "news-feeds",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "latest news on semiconductor export rules"
+    },
+    {
+      "config": "rewritten",
+      "question": "latest news on semiconductor export rules",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.3,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 15.87,
+      "providers": "news-feeds",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "semiconductor export controls December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "what is the latest on interest rate decisions",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.466,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 13.41,
+      "providers": "news-feeds",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "what is the latest on interest rate decisions"
+    },
+    {
+      "config": "rewritten",
+      "question": "what is the latest on interest rate decisions",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.394,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 13.35,
+      "providers": "news-feeds",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "central bank interest rate decision December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "recent news about electric vehicle sales",
+      "kind": "current",
+      "answered": true,
+      "sources": 2,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.971,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 41.25,
+      "providers": "wikipedia",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Electric_car_use_by_country",
+        "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle"
+      ],
+      "query": "recent news about electric vehicle sales"
+    },
+    {
+      "config": "rewritten",
+      "question": "recent news about electric vehicle sales",
+      "kind": "current",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.918,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 14.21,
+      "providers": "wikipedia",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Electric_car_use_by_country",
+        "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle",
+        "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle"
+      ],
+      "query": "electric vehicle sales 2026"
+    },
+    {
+      "config": "raw",
+      "question": "what is happening with ai regulation right now",
+      "kind": "current",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.902,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 14.13,
+      "providers": "wikipedia",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Deepfake",
+        "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence",
+        "https://en.wikipedia.org/wiki/Government_by_algorithm"
+      ],
+      "query": "what is happening with ai regulation right now"
+    },
+    {
+      "config": "rewritten",
+      "question": "what is happening with ai regulation right now",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.381,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 14.69,
+      "providers": "news-feeds",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "AI regulation December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "latest developments in the middle east conflict",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.527,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 17.77,
+      "providers": "news-feeds",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "latest developments in the middle east conflict"
+    },
+    {
+      "config": "rewritten",
+      "question": "latest developments in the middle east conflict",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.582,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 15.36,
+      "providers": "news-feeds",
+      "notes": 3,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "Middle East conflict December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "what did tesla announce recently",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.467,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 13.99,
+      "providers": "news-feeds",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "what did tesla announce recently"
+    },
+    {
+      "config": "rewritten",
+      "question": "what did tesla announce recently",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.275,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 15.98,
+      "providers": "news-feeds",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "Tesla announcement December 2026"
+    },
+    {
+      "config": "raw",
+      "question": "current news on inflation in the united kingdom",
+      "kind": "current",
+      "answered": true,
+      "sources": 1,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.379,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 13.95,
+      "providers": "news-feeds",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "current news on inflation in the united kingdom"
+    },
+    {
+      "config": "rewritten",
+      "question": "current news on inflation in the united kingdom",
+      "kind": "current",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 1.0,
+      "relevance": 0.484,
+      "fresh_7d": 1.0,
+      "dated": 1.0,
+      "latency_s": 15.72,
+      "providers": "news-feeds",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "UK inflation rate November 2026"
+    },
+    {
+      "config": "raw",
+      "question": "who was alan turing",
+      "kind": "reference",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 1.0,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 3.26,
+      "providers": "wikipedia",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Alan_Turing",
+        "https://en.wikipedia.org/wiki/Alan_Turing_law",
+        "https://en.wikipedia.org/wiki/Legacy_of_Alan_Turing"
+      ],
+      "query": "who was alan turing"
+    },
+    {
+      "config": "rewritten",
+      "question": "who was alan turing",
+      "kind": "reference",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.961,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 14.36,
+      "providers": "wikipedia",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Alan_Turing",
+        "https://en.wikipedia.org/wiki/Alan_Turing%3A_The_Enigma",
+        "https://en.wikipedia.org/wiki/The_Turing_Guide"
+      ],
+      "query": "Alan Turing biography"
+    },
+    {
+      "config": "raw",
+      "question": "what is the capital of kazakhstan",
+      "kind": "reference",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 1.0,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 2.03,
+      "providers": "wikipedia",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Astana",
+        "https://en.wikipedia.org/wiki/Economy_of_Kazakhstan",
+        "https://en.wikipedia.org/wiki/Kazakhstan"
+      ],
+      "query": "what is the capital of kazakhstan"
+    },
+    {
+      "config": "rewritten",
+      "question": "what is the capital of kazakhstan",
+      "kind": "reference",
+      "answered": true,
+      "sources": 2,
+      "domains": 2,
+      "quality": 0.875,
+      "relevance": 0.865,
+      "fresh_7d": 0.5,
+      "dated": 0.5,
+      "latency_s": 15.89,
+      "providers": "news-feeds,wikipedia",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Astana",
+        "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "query": "Kazakhstan capital city"
+    },
+    {
+      "config": "raw",
+      "question": "how does tls certificate verification work",
+      "kind": "reference",
+      "answered": true,
+      "sources": 2,
+      "domains": 2,
+      "quality": 0.6,
+      "relevance": 0.515,
+      "fresh_7d": 0.0,
+      "dated": 0.5,
+      "latency_s": 23.72,
+      "providers": "news-feeds,gdelt-news,wikipedia",
+      "notes": 1,
+      "error": "",
+      "urls": [
+        "https://bbs.csdn.net/topics/620624608",
+        "https://en.wikipedia.org/wiki/Certificate_authority"
+      ],
+      "query": "how does tls certificate verification work"
+    },
+    {
+      "config": "rewritten",
+      "question": "how does tls certificate verification work",
+      "kind": "reference",
+      "answered": true,
+      "sources": 3,
+      "domains": 2,
+      "quality": 0.65,
+      "relevance": 0.65,
+      "fresh_7d": 0.0,
+      "dated": 0.333,
+      "latency_s": 20.73,
+      "providers": "gdelt-news,wikipedia",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Public_key_certificate",
+        "https://en.wikipedia.org/wiki/Web_of_trust",
+        "https://trynito.ai/blog/encrypted-inference-tees"
+      ],
+      "query": "TLS certificate verification chain of trust"
+    },
+    {
+      "config": "raw",
+      "question": "what is an exchange traded fund",
+      "kind": "reference",
+      "answered": true,
+      "sources": 3,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.705,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 1.96,
+      "providers": "wikipedia",
+      "notes": 0,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Exchange-traded_fund",
+        "https://en.wikipedia.org/wiki/Exchange-traded_note",
+        "https://en.wikipedia.org/wiki/Inverse_exchange-traded_fund"
+      ],
+      "query": "what is an exchange traded fund"
+    },
+    {
+      "config": "rewritten",
+      "question": "what is an exchange traded fund",
+      "kind": "reference",
+      "answered": true,
+      "sources": 2,
+      "domains": 1,
+      "quality": 0.75,
+      "relevance": 0.583,
+      "fresh_7d": 0.0,
+      "dated": 0.0,
+      "latency_s": 14.59,
+      "providers": "news-feeds,wikipedia",
+      "notes": 2,
+      "error": "",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Commodity_market",
+        "https://en.wikipedia.org/wiki/Fund_of_funds"
+      ],
+      "query": "exchange traded fund definition"
+    }
+  ]
+}
