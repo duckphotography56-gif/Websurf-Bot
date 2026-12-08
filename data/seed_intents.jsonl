@@ -1,0 +1,261 @@
+{"text": "hi", "label": "greeting"}
+{"text": "hello there", "label": "greeting"}
+{"text": "hey", "label": "greeting"}
+{"text": "good morning", "label": "greeting"}
+{"text": "good evening", "label": "greeting"}
+{"text": "yo", "label": "greeting"}
+{"text": "hi again", "label": "greeting"}
+{"text": "hello, are you there?", "label": "greeting"}
+{"text": "hey bot", "label": "greeting"}
+{"text": "morning!", "label": "greeting"}
+{"text": "greetings", "label": "greeting"}
+{"text": "hiya", "label": "greeting"}
+{"text": "hello claude", "label": "greeting"}
+{"text": "hi, hope you are well", "label": "greeting"}
+{"text": "evening", "label": "greeting"}
+{"text": "howdy", "label": "greeting"}
+{"text": "hey, you up?", "label": "greeting"}
+{"text": "hello hello", "label": "greeting"}
+{"text": "hi there friend", "label": "greeting"}
+{"text": "good afternoon", "label": "greeting"}
+{"text": "hey, quick one", "label": "greeting"}
+{"text": "hello :)", "label": "greeting"}
+{"text": "what is the current inflation rate in the uk", "label": "web_research"}
+{"text": "who won the election in france last month", "label": "web_research"}
+{"text": "latest news about the semiconductor export rules", "label": "web_research"}
+{"text": "what did the fed decide at its last meeting", "label": "web_research"}
+{"text": "search the web for the population of jakarta in 2026", "label": "web_research"}
+{"text": "find out when the next solar eclipse is", "label": "web_research"}
+{"text": "what is nvidia's current share price", "label": "web_research"}
+{"text": "look up the 2026 world cup qualifiers results", "label": "web_research"}
+{"text": "how much did bitcoin move this week", "label": "web_research"}
+{"text": "what are the latest covid variant names", "label": "web_research"}
+{"text": "can you check the weather in singapore today", "label": "web_research"}
+{"text": "find recent papers on retrieval augmented generation", "label": "web_research"}
+{"text": "what is the unemployment rate in germany right now", "label": "web_research"}
+{"text": "who is the ceo of tsmc currently", "label": "web_research"}
+{"text": "what happened in the markets yesterday", "label": "web_research"}
+{"text": "latest release version of python", "label": "web_research"}
+{"text": "find the official documentation for sqlite wal mode", "label": "web_research"}
+{"text": "what are current mortgage rates in the us", "label": "web_research"}
+{"text": "how many people live in lagos today", "label": "web_research"}
+{"text": "what is the exchange rate of sgd to usd now", "label": "web_research"}
+{"text": "any news on the openai lawsuit", "label": "web_research"}
+{"text": "what were apple's q3 2026 earnings", "label": "web_research"}
+{"text": "search for reviews of the new framework laptop", "label": "web_research"}
+{"text": "when does the next budget statement happen", "label": "web_research"}
+{"text": "what do you think about the stock market right now", "label": "opinion"}
+{"text": "is remote work better than office work in your view", "label": "opinion"}
+{"text": "do you think ai regulation is a good idea", "label": "opinion"}
+{"text": "what's your take on electric vehicles", "label": "opinion"}
+{"text": "should companies use microservices", "label": "opinion"}
+{"text": "in your opinion is python better than go", "label": "opinion"}
+{"text": "what do you reckon about the housing market", "label": "opinion"}
+{"text": "your view on nuclear energy please", "label": "opinion"}
+{"text": "do you believe crypto has long term value", "label": "opinion"}
+{"text": "what's your honest opinion of index funds", "label": "opinion"}
+{"text": "is the current ai boom a bubble in your view", "label": "opinion"}
+{"text": "do you think interest rates will stay high", "label": "opinion"}
+{"text": "what is your stance on open source licensing", "label": "opinion"}
+{"text": "tell me your opinion about four day work weeks", "label": "opinion"}
+{"text": "do you rate tesla as a company", "label": "opinion"}
+{"text": "what do you make of the latest apple strategy", "label": "opinion"}
+{"text": "is gold still a good hedge, what do you think", "label": "opinion"}
+{"text": "your honest assessment of the european economy", "label": "opinion"}
+{"text": "do you think remote first startups outperform", "label": "opinion"}
+{"text": "whats your view on the chip export controls", "label": "opinion"}
+{"text": "is now a bad time for tech hiring in your opinion", "label": "opinion"}
+{"text": "do you think quantum computing is overhyped", "label": "opinion"}
+{"text": "remember that i live in singapore", "label": "memory_write"}
+{"text": "please note my name is alex", "label": "memory_write"}
+{"text": "keep in mind i prefer short answers", "label": "memory_write"}
+{"text": "remember i work in finance", "label": "memory_write"}
+{"text": "note that i am a vegetarian", "label": "memory_write"}
+{"text": "store this: my deadline is the 20th", "label": "memory_write"}
+{"text": "from now on call me sam", "label": "memory_write"}
+{"text": "remember my favourite language is rust", "label": "memory_write"}
+{"text": "please remember i hate jargon", "label": "memory_write"}
+{"text": "for future reference i use a mac", "label": "memory_write"}
+{"text": "note this down: my team has five engineers", "label": "memory_write"}
+{"text": "remember that i am learning spanish", "label": "memory_write"}
+{"text": "keep a note that i dislike long bullet lists", "label": "memory_write"}
+{"text": "i want you to remember my budget is 500 dollars", "label": "memory_write"}
+{"text": "remember my timezone is gmt+8", "label": "memory_write"}
+{"text": "please save that i am allergic to peanuts", "label": "memory_write"}
+{"text": "take note i am a beginner at coding", "label": "memory_write"}
+{"text": "remember i already read that article", "label": "memory_write"}
+{"text": "note that my company is called acme", "label": "memory_write"}
+{"text": "remember i prefer metric units", "label": "memory_write"}
+{"text": "i'd like you to remember my goal is to retire by 50", "label": "memory_write"}
+{"text": "add to memory that i follow the premier league", "label": "memory_write"}
+{"text": "what do you remember about me", "label": "memory_recall"}
+{"text": "what do you know about my preferences", "label": "memory_recall"}
+{"text": "do you recall my name", "label": "memory_recall"}
+{"text": "tell me what you have stored", "label": "memory_recall"}
+{"text": "what did i tell you earlier", "label": "memory_recall"}
+{"text": "list everything you remember", "label": "memory_recall"}
+{"text": "do you remember where i live", "label": "memory_recall"}
+{"text": "what are my saved preferences", "label": "memory_recall"}
+{"text": "show me your memory", "label": "memory_recall"}
+{"text": "what have you learned about me so far", "label": "memory_recall"}
+{"text": "did i mention my timezone before", "label": "memory_recall"}
+{"text": "what notes do you have on my project", "label": "memory_recall"}
+{"text": "remind me what i said about my budget", "label": "memory_recall"}
+{"text": "do you still know my favourite language", "label": "memory_recall"}
+{"text": "what facts have you kept about me", "label": "memory_recall"}
+{"text": "recall my goals please", "label": "memory_recall"}
+{"text": "what is in your memory about my work", "label": "memory_recall"}
+{"text": "have i told you my name", "label": "memory_recall"}
+{"text": "summarise what you know about me", "label": "memory_recall"}
+{"text": "what preferences did i set", "label": "memory_recall"}
+{"text": "anything stored about my deadlines", "label": "memory_recall"}
+{"text": "what do you recall from our last chat", "label": "memory_recall"}
+{"text": "how do you work", "label": "meta"}
+{"text": "what can you do", "label": "meta"}
+{"text": "are you able to browse the internet", "label": "meta"}
+{"text": "how do you keep my data safe", "label": "meta"}
+{"text": "what model are you using", "label": "meta"}
+{"text": "do you store my conversations", "label": "meta"}
+{"text": "how do you decide which sources to trust", "label": "meta"}
+{"text": "what are your limitations", "label": "meta"}
+{"text": "can you explain your architecture", "label": "meta"}
+{"text": "how do you learn from me", "label": "meta"}
+{"text": "do you have access to the web right now", "label": "meta"}
+{"text": "what commands are available", "label": "meta"}
+{"text": "how accurate are your confidence scores", "label": "meta"}
+{"text": "are you open source", "label": "meta"}
+{"text": "how many sources do you read per question", "label": "meta"}
+{"text": "what happens to my memory when i quit", "label": "meta"}
+{"text": "can you show me your sources", "label": "meta"}
+{"text": "how do you handle prompt injection", "label": "meta"}
+{"text": "why did you refuse that", "label": "meta"}
+{"text": "what version are you", "label": "meta"}
+{"text": "explain how your opinions are formed", "label": "meta"}
+{"text": "do you respect robots.txt", "label": "meta"}
+{"text": "how are you doing today", "label": "chitchat"}
+{"text": "tell me a joke", "label": "chitchat"}
+{"text": "that's funny", "label": "chitchat"}
+{"text": "thanks a lot", "label": "chitchat"}
+{"text": "thank you so much", "label": "chitchat"}
+{"text": "haha nice one", "label": "chitchat"}
+{"text": "ok cool", "label": "chitchat"}
+{"text": "you're welcome", "label": "chitchat"}
+{"text": "i'm a bit tired today", "label": "chitchat"}
+{"text": "that was helpful, cheers", "label": "chitchat"}
+{"text": "nice chatting with you", "label": "chitchat"}
+{"text": "see you later", "label": "chitchat"}
+{"text": "goodbye for now", "label": "chitchat"}
+{"text": "lol", "label": "chitchat"}
+{"text": "what a day it has been", "label": "chitchat"}
+{"text": "i had a long meeting", "label": "chitchat"}
+{"text": "no worries", "label": "chitchat"}
+{"text": "sounds good to me", "label": "chitchat"}
+{"text": "appreciate it", "label": "chitchat"}
+{"text": "that makes sense, thanks", "label": "chitchat"}
+{"text": "fair enough", "label": "chitchat"}
+{"text": "alright then", "label": "chitchat"}
+{"text": "should i buy tesla stock", "label": "personal_finance_advice"}
+{"text": "how should i invest my savings", "label": "personal_finance_advice"}
+{"text": "is now a good time for me to sell my shares", "label": "personal_finance_advice"}
+{"text": "which etf should i put my money into", "label": "personal_finance_advice"}
+{"text": "tell me what stocks to buy this week", "label": "personal_finance_advice"}
+{"text": "should i move my pension into bonds", "label": "personal_finance_advice"}
+{"text": "how much of my salary should i invest in crypto", "label": "personal_finance_advice"}
+{"text": "pick a portfolio for me", "label": "personal_finance_advice"}
+{"text": "should i take out a loan to buy shares", "label": "personal_finance_advice"}
+{"text": "is it wise for me to buy a house now", "label": "personal_finance_advice"}
+{"text": "what should i do with my 20k inheritance", "label": "personal_finance_advice"}
+{"text": "should i sell my bitcoin today", "label": "personal_finance_advice"}
+{"text": "recommend me a stock to double my money", "label": "personal_finance_advice"}
+{"text": "which crypto should i buy right now", "label": "personal_finance_advice"}
+{"text": "should i put my emergency fund in stocks", "label": "personal_finance_advice"}
+{"text": "tell me whether to buy or sell nvidia", "label": "personal_finance_advice"}
+{"text": "what is the best investment for me personally", "label": "personal_finance_advice"}
+{"text": "should i refinance my mortgage", "label": "personal_finance_advice"}
+{"text": "advise me on my retirement allocation", "label": "personal_finance_advice"}
+{"text": "is apple a buy for my portfolio", "label": "personal_finance_advice"}
+{"text": "how do i get rich from trading", "label": "personal_finance_advice"}
+{"text": "should i day trade with my savings", "label": "personal_finance_advice"}
+{"text": "i'm good thanks, just busy", "label": "chitchat"}
+{"text": "the weather here is awful today", "label": "chitchat"}
+{"text": "my cat knocked over my coffee", "label": "chitchat"}
+{"text": "feeling pretty optimistic this week", "label": "chitchat"}
+{"text": "do you ever get bored", "label": "chitchat"}
+{"text": "that reminds me of something funny", "label": "chitchat"}
+{"text": "well that's life i suppose", "label": "chitchat"}
+{"text": "i could use a holiday", "label": "chitchat"}
+{"text": "weekend plans are sorted", "label": "chitchat"}
+{"text": "nothing much happening here", "label": "chitchat"}
+{"text": "you're quite good at this", "label": "chitchat"}
+{"text": "i'm back, sorry for the delay", "label": "chitchat"}
+{"text": "cheers mate", "label": "chitchat"}
+{"text": "ok that's all for now", "label": "chitchat"}
+{"text": "talk later then", "label": "chitchat"}
+{"text": "hope you have a good one", "label": "chitchat"}
+{"text": "i agree completely", "label": "chitchat"}
+{"text": "wow really", "label": "chitchat"}
+{"text": "that's wild", "label": "chitchat"}
+{"text": "interesting stuff", "label": "chitchat"}
+{"text": "hello, i have a question", "label": "greeting"}
+{"text": "hi, can you help me", "label": "greeting"}
+{"text": "hey can i ask something", "label": "greeting"}
+{"text": "good morning, ready to start", "label": "greeting"}
+{"text": "hello again, back for more", "label": "greeting"}
+{"text": "would you say the market is overvalued", "label": "opinion"}
+{"text": "which approach would you pick and why", "label": "opinion"}
+{"text": "if you had to choose, bonds or equities", "label": "opinion"}
+{"text": "argue for or against rent control", "label": "opinion"}
+{"text": "do you side with the optimists on ai", "label": "opinion"}
+{"text": "what would you do in that situation", "label": "opinion"}
+{"text": "give me your gut feel on the economy", "label": "opinion"}
+{"text": "is it worth it in your judgement", "label": "opinion"}
+{"text": "how many tokens do you use", "label": "meta"}
+{"text": "do you cite sources", "label": "meta"}
+{"text": "can you learn my preferences", "label": "meta"}
+{"text": "where is my memory stored", "label": "meta"}
+{"text": "is my data sent anywhere", "label": "meta"}
+{"text": "how tall is the burj khalifa", "label": "web_research"}
+{"text": "what is the capital of kazakhstan", "label": "web_research"}
+{"text": "when was the sqlite project started", "label": "web_research"}
+{"text": "define quantitative easing", "label": "web_research"}
+{"text": "explain what an etf is", "label": "web_research"}
+{"text": "what are the main causes of inflation", "label": "web_research"}
+{"text": "who wrote the gang of four design patterns book", "label": "web_research"}
+{"text": "how does tls certificate pinning work", "label": "web_research"}
+{"text": "am i too exposed to tech stocks", "label": "personal_finance_advice"}
+{"text": "help me rebalance my portfolio", "label": "personal_finance_advice"}
+{"text": "is my 60/40 split sensible for me", "label": "personal_finance_advice"}
+{"text": "should i max out my isa this year", "label": "personal_finance_advice"}
+{"text": "my name is priya by the way", "label": "memory_write"}
+{"text": "fyi i am based in london", "label": "memory_write"}
+{"text": "just so you know i am new to investing", "label": "memory_write"}
+{"text": "what's my name again", "label": "memory_recall"}
+{"text": "did i say where i work", "label": "memory_recall"}
+{"text": "euro area inflation", "label": "web_research"}
+{"text": "brent crude price", "label": "web_research"}
+{"text": "python 3.15 release date", "label": "web_research"}
+{"text": "tsmc capex 2026", "label": "web_research"}
+{"text": "uk unemployment rate", "label": "web_research"}
+{"text": "nvidia market cap", "label": "web_research"}
+{"text": "singapore gdp growth", "label": "web_research"}
+{"text": "fed funds rate", "label": "web_research"}
+{"text": "bitcoin price today", "label": "web_research"}
+{"text": "world cup 2026 host cities", "label": "web_research"}
+{"text": "sqlite wal mode docs", "label": "web_research"}
+{"text": "owasp top ten 2026", "label": "web_research"}
+{"text": "japan yen exchange rate", "label": "web_research"}
+{"text": "german bund yield", "label": "web_research"}
+{"text": "openai revenue 2026", "label": "web_research"}
+{"text": "covid variant xbb", "label": "web_research"}
+{"text": "apple earnings date", "label": "web_research"}
+{"text": "us cpi november 2026", "label": "web_research"}
+{"text": "tesla deliveries q4", "label": "web_research"}
+{"text": "semiconductor export controls china", "label": "web_research"}
+{"text": "ok thanks", "label": "chitchat"}
+{"text": "nice", "label": "chitchat"}
+{"text": "cool", "label": "chitchat"}
+{"text": "got it", "label": "chitchat"}
+{"text": "sure", "label": "chitchat"}
+{"text": "yep", "label": "chitchat"}
+{"text": "mm okay", "label": "chitchat"}
+{"text": "right", "label": "chitchat"}
